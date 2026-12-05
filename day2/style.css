@@ -1,0 +1,46 @@
+/* colors */
+ /* named colors */
+
+
+ h1{
+    color: aquamarine;background-color: black;
+ }
+
+ /* hexadecimal */
+ h1{
+    color: #ff0000;
+    color:#00ff00;
+    color:#0000ff;
+ }
+
+ /* RGB */
+ h1{
+    color:rgb(57, 133, 133);
+ }
+ /* RGBA */
+ h1{
+    color:rgba(109, 173, 101, 0.473);
+
+ }
+
+ /* HSL */
+ h1{
+    color: hsl(12, 70%, 0.7%)
+ }
+
+ /* hsla */
+ h1{
+    color: rgba(31,60,70, 0.1%)
+ }
+
+ /* background color */
+ h1{
+    color:black
+    background-colorbisque
+ }
+
+
+ /* universal selector */
+ *{
+    background-color: #ff0000;
+ }

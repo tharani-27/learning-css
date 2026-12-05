@@ -1,0 +1,33 @@
+
+
+/* general sibling selector */
+.gen h1~p{
+    color:rgb(38, 173, 63)
+}
+
+/* attribute selecctor */
+[type="text"]{
+    border: chartreuse;
+}
+*{
+   
+    background-image: url(./IMG_3419.JPG);
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+
+}
+
+/* border */
+button{
+  
+    border: 5px dotted red;
+    border: 5px dashed green;
+    border: 5px solid red;
+    border: none;
+     background-color: rgb(196, 255, 204);
+
+
+}

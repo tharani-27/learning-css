@@ -1,0 +1,37 @@
+*{
+    background-color: bisque;
+    color:blue
+}
+/* id selector */
+#id-sel{
+    color: #a0ff74;
+}
+/* element selector */
+#p{
+    color:rgb(103, 103, 143);
+    font-size: 400px;
+    font-weight:500
+}
+/* class selector */
+.class-sel{
+    color:rgb(102, 60, 141);
+    background-color:rgba(29, 117, 113, 0.562);
+}
+
+/* desecendt selector */
+.red p,span,small{
+    color: darkred;
+}
+/* grouping selector */
+h1,span,h5{
+    color:lawngreen;
+}
+/* grouping selector */
+h4{
+    color:blue
+}
+
+/* child selector */
+.child > div{
+    color: #92306c;
+}   
