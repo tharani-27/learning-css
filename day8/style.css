@@ -1,0 +1,46 @@
+/* display block */
+/* .box1{
+    display:block;
+    background-color:blueviolet;
+}
+
+.box2{
+    display:block;
+    background-color:burlywood
+}
+
+.span{
+    display:inline;
+
+} */
+
+/* display inline block */
+/* span{
+  display:inline-block;
+  background-color: rgb(255, 127, 127);
+  height:30px;
+  width:100%
+}
+ */
+
+ /* h1{
+    display:none;
+    opacity:0;
+
+}
+
+.flex{
+    display:flex;
+    flex-direction: column;
+    flex-direction: row;
+} */
+
+/* .grid{
+    display:grid;
+    grid-template-columns: 100px 100px;
+} */
+
+.inline-grid{
+    display:inline grid;
+    grid-template-columns: 100px 100px;
+}

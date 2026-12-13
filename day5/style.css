@@ -1,0 +1,50 @@
+/* Reset - Margin & Padding */
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+
+/* Margin */
+/* button{
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-right: 90px;
+    margin-bottom: 75px;
+}
+button{
+    margin: 200px 100px 50px 20px;
+}
+button{
+    margin: 100px 200px; 
+} */
+
+/* Padding */
+/* button{
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 100px;
+    padding-bottom: 35px;
+}
+button{
+    padding: 20px 30px 50px 10px;
+}
+button{
+    padding: 20px 100px;
+} */
+
+/* Height & Width */
+/* button{
+    height: 300px;
+    width: 200px;
+} */
+
+
+/* Outline */
+/* button{
+    outline: 3px solid greenyellow;
+    border: 2px solid blue;
+
+    outline-width: 5px;
+    outline-style: inset;
+    outline-color: blueviolet;
+} */

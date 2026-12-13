@@ -1,0 +1,45 @@
+/* links */
+/* unvisited link */
+/* a:link{
+    color:rgb(255, 127, 127);
+} */
+/* visited links */
+/* a:visited{
+   color:rgb(58, 226, 43);
+} */
+
+/* a:hover{
+    color:aqua;
+} */
+
+/* a:active{
+    color:black
+} */
+
+/* ul{
+    list-style: circle;
+    list-style:lower-alpha;
+    list-style: inside;
+    list-style: lower-latin;
+    list-style:none;
+} */
+
+/* ol{
+    list-style: lower-alpha;
+    list-style: upper-alpha;
+    list-style: lower-roman;
+    list-style: upper-roman;
+    list-style: lower-greek;
+    list-style: decimal;
+    list-style: none;
+} */
+ 
+table{
+    border:2px solid brown;
+    height:auto;
+    width:100%;
+    text-align: center;
+    border-collapse: separate;
+    border-collapse: collapse;
+    border-spacing:10px;
+}

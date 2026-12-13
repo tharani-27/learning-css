@@ -1,0 +1,83 @@
+ *{
+    margin:0px;
+    padding:0px;
+ }
+
+ /* box model */
+ /* p{
+    border:2px solid greenyellow;
+    height:100px;
+    width:200px;
+    padding:200px;
+} */
+
+/* box sizing */
+/* p{
+    box-sizing: content-box;
+    box-sizing: border-box;
+    border: 2px solid pink;
+    height: 100px;
+    width: 100%;
+} */
+
+/* text */
+/* p{
+    color: red;
+    background-color: aquamarine;
+
+} */
+
+/* text alignment */
+/* p{
+    text-align: center;
+    text-align:left;
+    text-align: right;
+    text-align:justify;
+} */
+/* text decoration */
+/* p{
+    text-decoration: overline;
+    text-decoration:underline;
+    text-decoration: line-through;
+    text-decoration: none;
+} */
+/* text transform */
+/* p{
+  text-transform: capitalize;
+  text-transform: uppercase;
+  text-transform: lowercase;
+  text-transform: none;
+} */
+
+/* text spacing */
+/* p{
+    /* letter spacing */
+    /* letter-spacing: 5px; */
+    /* word-spacing: 10px;
+
+
+    /* text shadow horizontal ,vertical ,opacity- lightess bright or low its our choice  */
+    /* text-shadow: 2px 2px 5px red; */
+/* } */
+
+/* fontfamily */
+p{
+    /* font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+    /* font style  */
+     /* font-style: normal;
+     font-style: italic;
+     font-style: oblique; */
+
+     /* font size */
+     /* font-size: x-small;
+     font-size: medium;
+     font-size:30px; */ 
+
+     /* font weight */
+     font-weight: 500;
+     font-weight: bolder;
+     font-weight: lighter;
+
+}
+

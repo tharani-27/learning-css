@@ -1,0 +1,139 @@
+/* display wrap */
+/* .wrap{
+    #wrap {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
+}
+}
+
+.box1{
+    height:250px;
+    width:250px;
+    background-color: darkblue;
+}
+
+.box2{
+    height:250px;
+    width:250px;
+    background-color: rgb(0, 139, 0);
+}
+.box3{
+    height:250px;
+    width:250px;
+    background-color: rgb(139, 0, 93);
+}
+.box4{
+    height:250px;
+    width:250px;
+    background-color: rgb(139, 79, 0);
+} */
+
+
+/* display grow  */
+/* .grow{
+   display:flex;
+   height:250px;
+   width:100%;
+   background-color:black
+
+}
+
+.box1{
+    height:100px;
+    width:100%;
+    background-color: rgb(150, 10, 10);
+    margin-top: 25px;
+    flex-grow:5;
+}
+
+.box2{
+    height:100px;
+    width:100%;
+    background-color: rgb(75, 10, 150);
+    margin-top: 25px;
+    flex-grow:5;
+}
+
+.box3{
+    height:100px;
+    width:100%;
+    background-color: rgb(10, 145, 150);
+    margin-top: 25px;
+    flex-grow:5;
+}
+
+.box4{
+    height:100px;
+    width:100%;
+    background-color: rgb(75, 10, 150);
+    margin-top: 25px;
+    flex-grow:5;
+} */
+
+/* flex shrink */
+/* .fshrink{
+    display:flex;
+    height:250px;
+    width:100px;
+    border:2px solid greenyellow;
+    
+}
+
+.shrink{
+    flex-basis: 200px;
+}
+
+.box1{
+    background-color: coral;
+    flex-shrink: 8;
+}
+
+.box2{
+    background-color: crimson;
+    flex-shrink: 7;
+} */
+
+/* .box3{
+    background-color: darkblue;
+    flex-shrink:6;
+}
+
+.box4{
+    background-color: darkolivegreen;
+    flex-shrink:9;
+} */
+
+
+.forder{
+    display:flex;
+    height:200px;
+    width:500px;
+    boder: 2px solid green;
+}
+
+.order{
+    flex-basis: 600px;
+}
+
+.box1{
+    background-color:coral;
+    order: 3;
+}
+
+.box2{
+    background-color: crimson;
+    order:4;
+} */
+
+.box3{
+    background-color: rgb(61, 61, 112);
+    order:1;
+}
+
+.box4{
+    background-color: darkolivegreen;
+    order: 2;
+}
