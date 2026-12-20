@@ -1,0 +1,126 @@
+/* *{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+
+.grid{
+    display: grid;
+    height:100vh;
+    width:100%;
+    border:2px solid black;
+
+
+    /* columns */
+    /* grid-template-columns: 100px 100px 100px 100px;
+    grid-template-columns: repeat(4,200px)300px;
+    grid-template-columns: repeat(3,100px) 200px 400px;
+    grid-template-columns: 1fr 2fr 3fr 4fr;
+    grid-template-columns: repeat(4,1fr)300px;
+    grid-template-columns: repeat(3,3fr) 4fr 5fr;
+    grid-template-columns: repeat(3, minmax(100px,1fr));
+ */
+
+    /* rows */
+    /* grid-template-rows: 100px 200px 100px 100px ;
+    grid-template-rows: repeat(3,100px)300px;
+    grid-template-rows: repeat(4,100px)200px 200px;
+    grid-template-rows: 1fr 2fr 3fr 4fr;
+    grid-template-rows: repeat(3,1fr)4fr 5fr;
+    grid-template-rows: repeat(3 minmax(200px,5fr)); */
+ 
+
+
+    /* grid rows and column */
+    /* grid-template: repeat(3,1fr)/repeat(4,4fr);
+    /* gap: 10px;
+    row-gap: 20px; */
+    /* column-gap: 10px;
+} */
+ 
+.grid{
+    display: grid;
+    height:100vh;
+    width:100%;
+    border:2px solid black;
+
+
+    grid-template: repeat(3,1fr)/repeat(3,1fr);
+    /* justify-content: center;
+    justify-items: start;
+    justify-items: stretch;
+    justify-items: end; */
+
+
+    align-items: center;
+    align-items:end;
+    align-items: start;
+
+
+    /* placeitems */
+    place-items: center center;
+    place-items:start center;
+    place-items:end start;
+    place-items:start;
+
+    /* justify content */
+    justify-content: center;
+    justify-content: space-between;
+    justify-content: space-around;
+    justify-content: end;
+
+    /* align items */
+    align-items:center;
+    align-items:start;
+
+    /* place content */
+    place-content: center space-between;
+     place-content: start space-around;
+    place-content: end space-around;
+    place-content: center space-around;
+
+
+    /* auto flow */
+    grid-auto-flow: column;
+}
+    
+
+
+
+
+.box1{
+    background-color: brown;
+}
+
+.box2{
+    background-color: blue;
+}
+
+.box3{
+    background-color: chocolate;
+}
+
+.box4{
+    background-color: chartreuse;
+}
+
+.box5{
+    background-color: darkgrey;
+}
+
+.box6{
+    background-color: pink;
+}
+
+.box7{
+    background-color: darkslategrey;
+}
+
+.box8{
+    background-color: orange;
+}
+
+.box9{
+    background-color: sienna;
+}

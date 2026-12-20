@@ -1,0 +1,99 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+/* Pseudo Classes */
+
+/* Hover */
+/* button {
+    background-color: green;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+button:hover {
+    background-color: blue;
+} */
+
+/* Active */
+/* button {
+    background-color: green;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    color:white;
+}
+
+/* Active */
+/* button {
+    background-color: green;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+/* button:active{
+    color: red;
+} */
+
+/* focus */
+/* input:focus{
+    border:2px solid red;
+    outline:none;
+} */
+
+
+/* p:first-child {
+    color: red;
+}
+
+p:last-child {
+    color: aqua;
+}
+
+p:nth-child(3) {
+    color: chartreuse;
+} */
+/* Checked */
+/* input:checked {
+    height: 50px;
+    width: 50px;
+} */
+
+/* Not Selected */
+/* p:not(.skip){
+    color: red;
+} */
+
+/* Disabled */
+/* input:disabled{
+    background-color: aqua;
+    cursor: not-allowed;
+} */
+
+/* Enabled */
+/* input:enabled{
+    border: 2px solid tomato;
+    outline: none;
+} */
+
+/* First, Last, nth of type */
+/* p:first-of-type {
+    color: red;
+}
+
+p:last-of-type {
+    color: aqua;
+}
+
+p:nth-last-of-type(3) {
+    color: blue;
+} */

@@ -1,0 +1,45 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+/* grid layouts */
+.container{
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr 50px;
+    grid-template-areas: 
+    "header header"
+    "sidebar main"
+    "footer footer";
+    gap:5px;
+    height:100vh;
+}
+
+.header{
+    grid-area: header;
+    background-color: blueviolet;
+}
+
+.sidebar{
+    grid-area:sidebar;
+    background-color: brown;
+}
+
+.main{
+    grid-area:main;
+    background-color: chartreuse;
+}
+
+.footer{
+    grid-area:footer;
+    background-color: darkblue;
+}
+
+.container>div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size:35px;
+}
